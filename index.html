@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary-fixed">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 bg-[#0c141f] dark:bg-[#0c141f] backdrop-blur-xl bg-opacity-70 flex justify-between items-center px-12 py-6 max-w-full mx-auto transition-colors duration-200">
+        <div class="text-xl font-light tracking-[0.2em] text-white uppercase">
+            LM SOLUCIONES
+        </div>
+        <div class="hidden md:flex gap-12 items-center font-['Inter'] font-light tracking-tight">
+            <a class="text-[#c4c6cf] hover:bg-[#323a47]/50 transition-colors duration-200 py-2 px-4"
+                href="#metodo">SERVICIOS</a>
+            <a class="text-[#c4c6cf] hover:bg-[#323a47]/50 transition-colors duration-200 py-2 px-4"
+                href="#historia">NOSOTROS</a>
+            <button
+                class="bg-primary-container text-on-primary-container py-3 px-8 text-sm font-semibold tracking-widest uppercase hover:brightness-110 transition-all duration-200">
+                CONSULTA
+            </button>
+        </div>
+    </nav>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="relative min-h-[921px] flex flex-col justify-center px-12 lg:px-24 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-transparent z-10">
+                </div>
+                <img class="w-full h-full object-cover grayscale opacity-30"
+                    alt="Moody architectural detail of industrial plumbing and concrete walls with dramatic lighting and deep shadows"
+                    src="img/banner.png" />
+            </div>
+            <div class="relative z-20 max-w-4xl space-y-8">
+                <div class="space-y-4">
+                    <span class="text-primary tracking-[0.3em] font-semibold text-xs uppercase block">INGENIERÍA &amp;
+                        GESTIÓN</span>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight text-white">
+                        ¿Tu cuenta de agua subió sin explicación?
+                    </h1>
+                    <p class="text-xl md:text-2xl font-light text-on-surface-variant max-w-2xl leading-relaxed">
+                        El problema no es tu consumo, es la construcción de tu villa.
+                        Soluciones técnicas para vecinos de <span class="text-secondary">Villa Doña Ignacia</span> y
+                        todo <span class="text-secondary">Talca</span>.
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row gap-6 pt-4">
+                    <button
+                        class="bg-primary-container text-on-primary-container px-10 py-5 text-sm font-bold uppercase tracking-widest flex items-center gap-4 group">
+                        Consultar por WhatsApp
+                        <span
+                            class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                    </button>
+                    <div
+                        class="flex items-center gap-4 text-on-surface-variant italic text-sm border-l border-outline-variant/30 pl-6">
+                        Liderado por Ricardo Lara
+                    </div>
+                </div>
+            </div>
+            <!-- Absolute decorative element -->
+            <div class="absolute bottom-12 right-12 hidden lg:block border-l border-outline-variant/20 pl-6">
+                <p class="text-[0.65rem] text-on-surface-variant tracking-[0.2em] font-semibold uppercase">01 /
+                    ARCHITECTURAL PRECISION</p>
+            </div>
+        </section>
+        <!-- Method Section (Bento Grid) -->
+        <section class="py-32 px-12 lg:px-24 bg-surface-container-low" id="metodo">
+            <div class="mb-24 flex flex-col md:flex-row justify-between items-end gap-8">
+                <h2 class="text-4xl font-light tracking-tight text-white">Nuestro Método</h2>
+                <p class="text-on-surface-variant text-sm tracking-widest font-light max-w-xs uppercase text-right">
+                    Excelencia técnica en cada etapa del proceso.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-0 outline-whisper">
+                <!-- Card 1 -->
+                <div
+                    class="p-12 space-y-12 border-r border-outline-variant/10 hover:bg-surface-bright/20 transition-colors duration-300">
+                    <span class="material-symbols-outlined text-4xl text-primary">radar</span>
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-light uppercase tracking-widest text-white">Detección</h3>
+                        <p class="text-primary text-sm font-semibold">Tecnología de Precisión</p>
+                        <p class="text-on-surface-variant text-sm leading-relaxed font-light">Utilizamos termografía e
+                            inspección acústica para localizar fugas invisibles sin romper innecesariamente.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="p-12 space-y-12 border-r border-outline-variant/10 hover:bg-surface-bright/20 transition-colors duration-300">
+                    <span class="material-symbols-outlined text-4xl text-primary">architecture</span>
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-light uppercase tracking-widest text-white">Reparación</h3>
+                        <p class="text-primary text-sm font-semibold">Ingeniería Definitiva</p>
+                        <p class="text-on-surface-variant text-sm leading-relaxed font-light">Corregimos fallas
+                            estructurales de origen mediante materiales de alta resistencia y normativas vigentes.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-12 hover:bg-surface-bright/20 transition-colors duration-300 space-y-12">
+                    <span class="material-symbols-outlined text-4xl text-primary">gavel</span>
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-light uppercase tracking-widest text-white">Gestión Legal</h3>
+                        <p class="text-primary text-sm font-semibold">Tu Dinero de Vuelta</p>
+                        <p class="text-on-surface-variant text-sm leading-relaxed font-light">Asesoría jurídica para
+                            reclamar cobros indebidos y vicios de construcción ante las entidades responsables.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Story Section -->
+        <section class="py-32 px-12 lg:px-24 flex flex-col md:flex-row gap-24 items-center" id="historia">
+            <div class="w-full md:w-1/2 relative">
+                <div
+                    class="relative aspect-video lg:aspect-[4/3] bg-surface-container-high outline-whisper p-2 overflow-hidden group shadow-xl">
+                    <!-- Imagen Horizontal -->
+                    <img class="w-full h-full object-cover grayscale opacity-90 transition-all duration-700 group-hover:scale-105"
+                        alt="Detección de problemas y soluciones técnicas" src="img/deteccion.png" />
+                    <!-- Tinte Azulado reducido -->
+                    <div class="absolute inset-0 bg-[#0c141f] opacity-10 pointer-events-none"></div>
+                    <div class="absolute inset-0 bg-primary mix-blend-color opacity-15 pointer-events-none"></div>
+                </div>
+                <!-- Box superpuesta ajustada -->
+                <div
+                    class="absolute -bottom-8 lg:-bottom-12 -right-4 lg:-right-12 bg-primary-container p-6 lg:p-8 hidden md:block shadow-2xl z-10 w-11/12 lg:w-4/5 outline-whisper">
+                    <p
+                        class="text-on-primary-container font-light text-lg lg:text-2xl italic leading-relaxed drop-shadow-sm">
+                        "Convertimos la indignación en
+                        solución."</p>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-8">
+                <span class="text-primary tracking-[0.2em] font-semibold text-xs uppercase block">RICARDO LARA /
+                    FUNDADOR</span>
+                <h2 class="text-4xl font-light tracking-tight text-white leading-tight">Del problema personal a la
+                    solución colectiva.</h2>
+                <div class="space-y-6 text-on-surface-variant font-light leading-relaxed">
+                    <p>Todo comenzó cuando recibí una cuenta de agua astronómica en mi propio hogar en Villa Doña
+                        Ignacia. Tras inspeccionar y no encontrar fugas visibles, mi experiencia en ingeniería me llevó
+                        a descubrir que el problema era sistémico.</p>
+                    <p>Entendí que no era el único. Cientos de vecinos en Talca enfrentaban el mismo abandono por parte
+                        de las constructoras. Así nació LM Soluciones: para defender nuestro derecho a una vivienda
+                        digna y cobros justos.</p>
+                </div>
+                <div class="pt-8 flex items-center gap-4">
+                    <div class="h-[1px] w-12 bg-primary"></div>
+                    <span class="text-xs tracking-widest font-semibold uppercase text-white">Ingeniería &amp;
+                        Gestión</span>
+                </div>
+            </div>
+        </section>
+        <!-- Local Proof / Social Trust -->
+        <section class="py-32 bg-surface-container-highest">
+            <div class="px-12 lg:px-24 text-center max-w-4xl mx-auto space-y-12">
+                <h2 class="text-3xl md:text-5xl font-light tracking-tight text-white">Resultados Reales en Talca</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 pt-12">
+                    <div class="p-12 bg-background/40 space-y-4 text-left border-l-2 border-primary">
+                        <h4 class="text-5xl font-light text-primary">70%</h4>
+                        <p class="text-sm font-semibold tracking-widest uppercase text-white">Ahorro Mensual</p>
+                        <p class="text-on-surface-variant text-sm font-light">Promedio de reducción en cuentas de agua
+                            tras intervención técnica.</p>
+                    </div>
+                    <div class="p-12 bg-background/40 space-y-4 text-left border-l-2 border-secondary">
+                        <h4 class="text-5xl font-light text-secondary">VDI</h4>
+                        <p class="text-sm font-semibold tracking-widest uppercase text-white">Villa Doña Ignacia</p>
+                        <p class="text-on-surface-variant text-sm font-light">Más de 40 hogares intervenidos con éxito
+                            estructural y legal.</p>
+                    </div>
+                </div>
+                <p class="text-on-surface-variant font-light italic">Ayudamos a vecinos de los sectores más afectados en
+                    Talca a recuperar la tranquilidad de su hogar.</p>
+            </div>
+        </section>
+        <!-- Final CTA -->
+        <section class="py-48 px-12 lg:px-24 text-center bg-background relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5 pointer-events-none">
+                <div
+                    class="h-full w-full bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:40px_40px]">
+                </div>
+            </div>
+            <div class="relative z-10 space-y-12">
+                <h2 class="text-4xl md:text-6xl font-light text-white tracking-tight leading-tight max-w-4xl mx-auto">
+                    No esperes a que la cuenta del próximo mes sea más alta.
+                </h2>
+                <button
+                    class="bg-primary-container text-on-primary-container px-16 py-8 text-lg font-bold uppercase tracking-[0.2em] hover:scale-105 transition-transform duration-300 shadow-2xl">
+                    Solicitar Auditoría Ahora
+                </button>
+                <p class="text-on-surface-variant text-xs tracking-widest uppercase font-semibold">Respuesta técnica en
+                    menos de 24 horas</p>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#0c141f] dark:bg-[#0c141f] border-t border-[#43474e]/15">
+        <div class="flex flex-col md:flex-row justify-between items-center w-full px-12 py-12 gap-8">
+            <div class="space-y-4">
+                <div class="text-lg font-light text-white uppercase tracking-widest">LM SOLUCIONES</div>
+                <p class="text-[#c4c6cf] font-['Inter'] text-[0.75rem] font-semibold uppercase tracking-widest">
+                    INGENIERÍA &amp; GESTIÓN
+                </p>
+            </div>
+            <div class="flex gap-12 font-['Inter'] text-[0.75rem] font-semibold uppercase tracking-widest">
+                <a class="text-[#c4c6cf] hover:text-[#3b82f6] transition-colors duration-200" href="#">SERVICIOS</a>
+                <a class="text-[#c4c6cf] hover:text-[#3b82f6] transition-colors duration-200" href="#">AVISO LEGAL</a>
+                <a class="text-[#c4c6cf] hover:text-[#3b82f6] transition-colors duration-200" href="#">CONTACTO</a>
+            </div>
+            <div
+                class="text-[#c4c6cf] font-['Inter'] text-[0.75rem] font-semibold uppercase tracking-widest text-right">
+                © 2024 LM SOLUCIONES | TODOS LOS DERECHOS RESERVADOS.
+            </div>
+        </div>
+    </footer>
+    <!-- Botón Whatsapp Flotante -->
+    <a href="https://wa.me/numerodeejemplo" target="_blank" rel="noopener noreferrer"
+        class="fixed bottom-6 right-6 z-[100] bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 hover:bg-green-600 transition-all duration-300 flex items-center justify-center group"
+        aria-label="Contáctanos por WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+            <path
+                d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.124.551 4.195 1.597 6.015L.197 23.51l5.602-1.469A11.966 11.966 0 0 0 12.031 24c6.646 0 12.031-5.385 12.031-12.031S18.677 0 12.031 0zm0 22.012c-1.802 0-3.567-.482-5.114-1.398l-.367-.217-3.799.996.996-3.799-.217-.367c-.916-1.547-1.398-3.312-1.398-5.114 0-5.545 4.512-10.057 10.057-10.057s10.057 4.512 10.057 10.057-4.512 10.057-10.057 10.057zm5.521-7.531c-.302-.151-1.791-.884-2.067-.985-.276-.1-.478-.151-.679.151-.201.302-.781.985-.958 1.186-.176.201-.353.226-.655.076-2.067-.985-3.535-2.067-4.469-4.22-.176-.402.201-.377.781-1.483.076-.151.025-.302-.05-.453-.076-.151-.679-1.634-.93-2.237-.251-.603-.503-.528-.679-.528-.176 0-.377-.025-.578-.025-.201 0-.528.076-.805.377-.276.302-1.057 1.03-1.057 2.513s1.082 2.915 1.233 3.116c.151.201 2.112 3.217 5.114 4.524 2.179.948 3.013.916 4.195.779 1.182-.138 2.615-1.071 2.993-2.11.377-1.041.377-1.926.276-2.11-.101-.184-.377-.285-.679-.436z" />
+        </svg>
+    </a>
+</body>
+
+</html>

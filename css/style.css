@@ -1,0 +1,18 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0c141f;
+    color: #dbe3f4;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+.glass-panel {
+    backdrop-filter: blur(20px);
+    background: rgba(20, 28, 40, 0.7);
+}
+
+.outline-whisper {
+    outline: 1px solid rgba(67, 71, 78, 0.15);
+}
